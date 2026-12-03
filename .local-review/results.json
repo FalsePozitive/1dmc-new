@@ -1,0 +1,2588 @@
+{
+  "cases": 61,
+  "checks": 539,
+  "failures": [],
+  "results": [
+    {
+      "width": 320,
+      "height": 740,
+      "mode": "home",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "intro clears region cards",
+          "pass": true
+        },
+        {
+          "name": "newsletter capped",
+          "pass": true
+        },
+        {
+          "name": "newsletter button compact",
+          "pass": true
+        },
+        {
+          "name": "newsletter subtitle aligned",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "mode": "contact",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "contact form fits panel",
+          "pass": true
+        },
+        {
+          "name": "contact inputs fit",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "mode": "country",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "best-time text uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "mode": "news",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "news list uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "mode": "home",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "intro clears region cards",
+          "pass": true
+        },
+        {
+          "name": "newsletter capped",
+          "pass": true
+        },
+        {
+          "name": "newsletter button compact",
+          "pass": true
+        },
+        {
+          "name": "newsletter subtitle aligned",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "mode": "contact",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "contact form fits panel",
+          "pass": true
+        },
+        {
+          "name": "contact inputs fit",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "mode": "country",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "best-time text uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "mode": "news",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "news list uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 600,
+      "height": 900,
+      "mode": "home",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "intro clears region cards",
+          "pass": true
+        },
+        {
+          "name": "newsletter capped",
+          "pass": true
+        },
+        {
+          "name": "newsletter button compact",
+          "pass": true
+        },
+        {
+          "name": "newsletter subtitle aligned",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 600,
+      "height": 900,
+      "mode": "contact",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "contact form fits panel",
+          "pass": true
+        },
+        {
+          "name": "contact inputs fit",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 600,
+      "height": 900,
+      "mode": "country",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "best-time text uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 600,
+      "height": 900,
+      "mode": "news",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "news list uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "mode": "home",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "intro clears region cards",
+          "pass": true
+        },
+        {
+          "name": "newsletter capped",
+          "pass": true
+        },
+        {
+          "name": "newsletter button compact",
+          "pass": true
+        },
+        {
+          "name": "newsletter subtitle aligned",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "mode": "contact",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "contact form fits panel",
+          "pass": true
+        },
+        {
+          "name": "contact inputs fit",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "mode": "country",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "best-time text uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "mode": "news",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "news list uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 820,
+      "height": 1180,
+      "mode": "home",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "intro clears region cards",
+          "pass": true
+        },
+        {
+          "name": "newsletter capped",
+          "pass": true
+        },
+        {
+          "name": "newsletter button compact",
+          "pass": true
+        },
+        {
+          "name": "newsletter subtitle aligned",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 820,
+      "height": 1180,
+      "mode": "contact",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "contact form fits panel",
+          "pass": true
+        },
+        {
+          "name": "contact inputs fit",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 820,
+      "height": 1180,
+      "mode": "country",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "best-time text uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 820,
+      "height": 1180,
+      "mode": "news",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "news list uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 834,
+      "height": 1194,
+      "mode": "home",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "intro clears region cards",
+          "pass": true
+        },
+        {
+          "name": "newsletter capped",
+          "pass": true
+        },
+        {
+          "name": "newsletter button compact",
+          "pass": true
+        },
+        {
+          "name": "newsletter subtitle aligned",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 834,
+      "height": 1194,
+      "mode": "contact",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "contact form fits panel",
+          "pass": true
+        },
+        {
+          "name": "contact inputs fit",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 834,
+      "height": 1194,
+      "mode": "country",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "best-time text uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 834,
+      "height": 1194,
+      "mode": "news",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "news list uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "mode": "home",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "intro clears region cards",
+          "pass": true
+        },
+        {
+          "name": "newsletter capped",
+          "pass": true
+        },
+        {
+          "name": "newsletter button compact",
+          "pass": true
+        },
+        {
+          "name": "newsletter subtitle aligned",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "mode": "contact",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "contact form fits panel",
+          "pass": true
+        },
+        {
+          "name": "contact inputs fit",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "mode": "country",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "best-time text uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "mode": "news",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "news list uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1180,
+      "height": 820,
+      "mode": "home",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "intro clears region cards",
+          "pass": true
+        },
+        {
+          "name": "newsletter capped",
+          "pass": true
+        },
+        {
+          "name": "newsletter button compact",
+          "pass": true
+        },
+        {
+          "name": "newsletter subtitle aligned",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1180,
+      "height": 820,
+      "mode": "contact",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "contact form fits panel",
+          "pass": true
+        },
+        {
+          "name": "contact inputs fit",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1180,
+      "height": 820,
+      "mode": "country",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "best-time text uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1180,
+      "height": 820,
+      "mode": "news",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "news list uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1194,
+      "height": 834,
+      "mode": "home",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "intro clears region cards",
+          "pass": true
+        },
+        {
+          "name": "newsletter capped",
+          "pass": true
+        },
+        {
+          "name": "newsletter button compact",
+          "pass": true
+        },
+        {
+          "name": "newsletter subtitle aligned",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1194,
+      "height": 834,
+      "mode": "contact",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "contact form fits panel",
+          "pass": true
+        },
+        {
+          "name": "contact inputs fit",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1194,
+      "height": 834,
+      "mode": "country",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "best-time text uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1194,
+      "height": 834,
+      "mode": "news",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "news list uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "mode": "home",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "intro clears region cards",
+          "pass": true
+        },
+        {
+          "name": "newsletter capped",
+          "pass": true
+        },
+        {
+          "name": "newsletter button compact",
+          "pass": true
+        },
+        {
+          "name": "newsletter subtitle aligned",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "mode": "contact",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "contact form fits panel",
+          "pass": true
+        },
+        {
+          "name": "contact inputs fit",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "mode": "country",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "best-time text uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "mode": "news",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "compact button visible",
+          "pass": true
+        },
+        {
+          "name": "menu initially closed",
+          "pass": true
+        },
+        {
+          "name": "menu opens once",
+          "pass": true
+        },
+        {
+          "name": "menu fits screen",
+          "pass": true
+        },
+        {
+          "name": "menu closes once",
+          "pass": true
+        },
+        {
+          "name": "news list uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1281,
+      "height": 800,
+      "mode": "home",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation visible",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation does not overlap",
+          "pass": true
+        },
+        {
+          "name": "intro clears region cards",
+          "pass": true
+        },
+        {
+          "name": "newsletter capped",
+          "pass": true
+        },
+        {
+          "name": "newsletter button compact",
+          "pass": true
+        },
+        {
+          "name": "newsletter subtitle aligned",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1281,
+      "height": 800,
+      "mode": "contact",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation visible",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation does not overlap",
+          "pass": true
+        },
+        {
+          "name": "contact form fits panel",
+          "pass": true
+        },
+        {
+          "name": "contact inputs fit",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1281,
+      "height": 800,
+      "mode": "country",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation visible",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation does not overlap",
+          "pass": true
+        },
+        {
+          "name": "best-time text uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1281,
+      "height": 800,
+      "mode": "news",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation visible",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation does not overlap",
+          "pass": true
+        },
+        {
+          "name": "news list uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 1024,
+      "mode": "home",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation visible",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation does not overlap",
+          "pass": true
+        },
+        {
+          "name": "intro clears region cards",
+          "pass": true
+        },
+        {
+          "name": "newsletter capped",
+          "pass": true
+        },
+        {
+          "name": "newsletter button compact",
+          "pass": true
+        },
+        {
+          "name": "newsletter subtitle aligned",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 1024,
+      "mode": "contact",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation visible",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation does not overlap",
+          "pass": true
+        },
+        {
+          "name": "contact form fits panel",
+          "pass": true
+        },
+        {
+          "name": "contact inputs fit",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 1024,
+      "mode": "country",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation visible",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation does not overlap",
+          "pass": true
+        },
+        {
+          "name": "best-time text uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 1024,
+      "mode": "news",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation visible",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation does not overlap",
+          "pass": true
+        },
+        {
+          "name": "news list uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "mode": "home",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation visible",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation does not overlap",
+          "pass": true
+        },
+        {
+          "name": "intro clears region cards",
+          "pass": true
+        },
+        {
+          "name": "newsletter capped",
+          "pass": true
+        },
+        {
+          "name": "newsletter button compact",
+          "pass": true
+        },
+        {
+          "name": "newsletter subtitle aligned",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "mode": "contact",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation visible",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation does not overlap",
+          "pass": true
+        },
+        {
+          "name": "contact form fits panel",
+          "pass": true
+        },
+        {
+          "name": "contact inputs fit",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "mode": "country",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation visible",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation does not overlap",
+          "pass": true
+        },
+        {
+          "name": "best-time text uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "mode": "news",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation visible",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation does not overlap",
+          "pass": true
+        },
+        {
+          "name": "news list uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "mode": "home",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation visible",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation does not overlap",
+          "pass": true
+        },
+        {
+          "name": "intro clears region cards",
+          "pass": true
+        },
+        {
+          "name": "newsletter capped",
+          "pass": true
+        },
+        {
+          "name": "newsletter button compact",
+          "pass": true
+        },
+        {
+          "name": "newsletter subtitle aligned",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "mode": "contact",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation visible",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation does not overlap",
+          "pass": true
+        },
+        {
+          "name": "contact form fits panel",
+          "pass": true
+        },
+        {
+          "name": "contact inputs fit",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "mode": "country",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation visible",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation does not overlap",
+          "pass": true
+        },
+        {
+          "name": "best-time text uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "mode": "news",
+      "checks": [
+        {
+          "name": "header fits",
+          "pass": true
+        },
+        {
+          "name": "RFP launcher visible",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation visible",
+          "pass": true
+        },
+        {
+          "name": "desktop navigation does not overlap",
+          "pass": true
+        },
+        {
+          "name": "news list uses tablet width",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 820,
+      "height": 500,
+      "mode": "RFP short viewport",
+      "checks": [
+        {
+          "name": "dialog inside visible screen",
+          "pass": true
+        },
+        {
+          "name": "wheel scrolls dialog",
+          "pass": true
+        },
+        {
+          "name": "Send reachable",
+          "pass": true
+        },
+        {
+          "name": "Close remains visible",
+          "pass": true
+        },
+        {
+          "name": "Escape restores page and focus",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1180,
+      "height": 650,
+      "mode": "RFP short viewport",
+      "checks": [
+        {
+          "name": "dialog inside visible screen",
+          "pass": true
+        },
+        {
+          "name": "wheel scrolls dialog",
+          "pass": true
+        },
+        {
+          "name": "Send reachable",
+          "pass": true
+        },
+        {
+          "name": "Close remains visible",
+          "pass": true
+        },
+        {
+          "name": "Escape restores page and focus",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 360,
+      "mode": "RFP short viewport",
+      "checks": [
+        {
+          "name": "dialog inside visible screen",
+          "pass": true
+        },
+        {
+          "name": "wheel scrolls dialog",
+          "pass": true
+        },
+        {
+          "name": "Send reachable",
+          "pass": true
+        },
+        {
+          "name": "Close remains visible",
+          "pass": true
+        },
+        {
+          "name": "Escape restores page and focus",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 420,
+      "mode": "RFP short viewport",
+      "checks": [
+        {
+          "name": "dialog inside visible screen",
+          "pass": true
+        },
+        {
+          "name": "wheel scrolls dialog",
+          "pass": true
+        },
+        {
+          "name": "Send reachable",
+          "pass": true
+        },
+        {
+          "name": "Close remains visible",
+          "pass": true
+        },
+        {
+          "name": "Escape restores page and focus",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "mode": "rotation and keyboard",
+      "checks": [
+        {
+          "name": "scrolled tablet menu opens",
+          "pass": true
+        },
+        {
+          "name": "rotation clears open menu state",
+          "pass": true
+        },
+        {
+          "name": "rotated portrait menu starts closed",
+          "pass": true
+        },
+        {
+          "name": "Tab enters dialog controls",
+          "pass": true
+        },
+        {
+          "name": "Shift Tab stays in dialog",
+          "pass": true
+        },
+        {
+          "name": "open dialog adapts to rotation and short height",
+          "pass": true
+        },
+        {
+          "name": "Close button restores page",
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

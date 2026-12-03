@@ -74,9 +74,9 @@ $mainimg = get_the_post_thumbnail_url( get_queried_object_id(), 'full' );
     </div>
     
     <div class="custom-select">
-    <select id="regmob">
-         <?php  output_country_posts_by_category_mobile( $region_id );?>       
-    </select>
+   <select id="regmob" style="text-transform: uppercase;" onchange="if (this.value) window.location.href = this.value;">
+    <?php select_country_posts_by_category( $region_id ); ?>
+</select>
     </div>
 </section>
 
@@ -92,18 +92,20 @@ $mainimg = get_the_post_thumbnail_url( get_queried_object_id(), 'full' );
 <section id="blogitems">
     <div class="titlebanner">
     <h2>LATEST NEWS</h2>
-    <a href="/<?php echo $current_slug; ?>/news-events" class="seemore">SEE MORE</a>
+    <a href="/<?php echo $current_slug; ?>/news-events" class="seemore desk">SEE MORE</a>
     </div>
 
     <div class="bgrid">
         <?php output_blog_cards_by_category( $region_id );?>
         
     </div>
+    <a href="/<?php echo $current_slug; ?>/news-events" class="seemore mobs">SEE MORE</a>
 </section>
 
 <?php get_footer(); ?>
 
 <script>
+
     var x, i, j, l, ll, selElmnt, a, b, c;
 /* Look for any elements with the class "custom-select": */
 x = document.getElementsByClassName("custom-select");
@@ -141,6 +143,9 @@ for (i = 0; i < l; i++) {
               y[k].removeAttribute("class");
             }
             this.setAttribute("class", "same-as-selected");
+            
+            /* Trigger the native change event so onchange fires */
+            s.dispatchEvent(new Event("change"));
             break;
           }
         }

@@ -48,156 +48,137 @@ get_header(); ?>
     </div>
 
     <?php
-    // Get all country categories (custom taxonomy)
+    // Get specific country categories sorted alphabetically
     $custom_order = array(10, 8, 11, 12, 13, 16, 14, 15);
     $categories = get_terms(array(
         'taxonomy'   => 'country-category',
         'hide_empty' => false,
         'include'    => $custom_order,
-        'orderby'    => 'include',
+        'orderby'    => 'name',
+        'order'      => 'ASC',
     ));
 
-    if ($categories && !is_wp_error($categories)) : 
-       $region_settings = get_field('region_settings', 'options');
-    $region_lookup = array();
-    
-    // Build a lookup array for quick matching
-    if ($region_settings) {
-        foreach ($region_settings as $setting) {
-            if (isset($setting['region']) && isset($setting['number_of_countries'])) {
-                $region_lookup[$setting['region']] = intval($setting['number_of_countries']);
-            }
-        }
-    }
-    
-    echo "<!-- Region lookup array: " . print_r($region_lookup, true) . " -->";
-?>
- <div class="countrygrid">
-    <?php foreach ($categories as $category) :
-        // Get one random 'country' post from this taxonomy term
-        $random_post = get_posts(array(
-            'post_type'      => 'country',
-            'posts_per_page' => 1,
-            'orderby'        => 'rand',
-            'tax_query'      => array(
-                array(
-                    'taxonomy' => 'country-category',
-                    'field'    => 'term_id',
-                    'terms'    => $category->term_id,
-                ),
-            ),
-        ));
-        
-        // Default image fallback
-        $image_url = '/wp-content/uploads/default-country.jpg';
-        
-        if (!empty($random_post)) {
-            global $wpdb;
-            
-            // Query the database directly
-            $results = $wpdb->get_results($wpdb->prepare(
-                "SELECT meta_value FROM {$wpdb->postmeta} 
-                WHERE post_id = %d AND meta_key = '_country'",
-                $random_post[0]->ID
-            ));
-            
-            $meta = array();
-            
-            if (!empty($results)) {
-                $raw_value = $results[0]->meta_value;
-                
-                // Try normal unserialization first
-                $meta = maybe_unserialize($raw_value);
-                
-                // If that fails, manually extract the data
-                if (!is_array($meta) || empty($meta)) {
-                    $meta = array();
-                    
-                    // Extract image_1
-                    $pattern = '/s:7:"image_1";s:\d+:"([^"]*)"(?:;|\})/';
-                    if (preg_match($pattern, $raw_value, $matches)) {
-                        $meta['image_1'] = $matches[1];
-                    }
+    if ($categories && !is_wp_error($categories)) :
+        $region_settings = get_field('region_settings', 'options');
+        $region_lookup = array();
+
+        // Build a lookup array for quick matching
+        if ($region_settings) {
+            foreach ($region_settings as $setting) {
+                if (isset($setting['region']) && isset($setting['number_of_countries'])) {
+                    $region_lookup[$setting['region']] = intval($setting['number_of_countries']);
                 }
             }
-            
-            if (!empty($meta['image_1'])) {
-                $image_url = esc_url($meta['image_1']);
-            }
         }
-        
-        // Category details
-        $cat_name  = esc_html($category->name);
-        $catlimit = 170;
-        $cat_desc = esc_html(wp_html_excerpt($category->description, $catlimit, '...'));
-        $cat_slug  = esc_html($category->slug);
-        $cat_link  = esc_url(get_term_link($category));
-        $cat_link  = str_replace('/country-category/', '/', $cat_link);
-        
-        // Get count from lookup array
-        $cat_count = isset($region_lookup[$cat_slug]) ? $region_lookup[$cat_slug] : 0;
-        
-        echo "<!-- Slug: '{$cat_slug}' | Count from lookup: {$cat_count} -->";
-        
-        // Only show if we have a count
-        if ($cat_count > 0) :
+
+        echo "<!-- Region lookup array: " . print_r($region_lookup, true) . " -->";
     ?>
-        <a href="<?php echo $cat_link; ?>"
-           class="card-link"
-           aria-label="Explore <?php echo $cat_name; ?>">
-            <div class="card">
-                <img src="<?php echo esc_url($image_url); ?>" alt="<?php echo $cat_name; ?>">
-                <h3><?php echo $cat_name; ?></h3>
-                <?php if ($cat_desc) : ?>
-                    <p><?php echo $cat_desc; ?></p>
-                <?php endif; ?>
-                <span class="card-cta">
-                    Explore <?php echo $cat_count; ?> local DMC<?php echo ($cat_count !== 1) ? 's' : ''; ?>
-                </span>
-            </div>
-        </a>
-    <?php 
-        endif;
-    endforeach; ?>
-</div>
-<?php endif; ?>
+    <div class="countrygrid">
+        <?php foreach ($categories as $category) :
+            $cat_slug  = esc_html($category->slug);
+            $cat_count = isset($region_lookup[$cat_slug]) ? $region_lookup[$cat_slug] : 0;
 
+            echo "<!-- Slug: '{$cat_slug}' | Count from lookup: {$cat_count} -->";
 
+            // Only proceed if we have a count
+            if ($cat_count > 0) :
+                // Get one random 'country' post from this taxonomy term
+                $random_post = get_posts(array(
+                    'post_type'      => 'country',
+                    'posts_per_page' => 1,
+                    'orderby'        => 'rand',
+                    'tax_query'      => array(
+                        array(
+                            'taxonomy' => 'country-category',
+                            'field'    => 'term_id',
+                            'terms'    => $category->term_id,
+                        ),
+                    ),
+                ));
+
+                // Default image fallback
+                $image_url = '/wp-content/uploads/default-country.jpg';
+
+                if (!empty($random_post)) {
+                    $post_id   = $random_post[0]->ID;
+                    $alt_thumb = get_field('alter_thumbnail', $post_id);
+
+                    if ($alt_thumb) {
+                        // Handles both Image URL and Image Array return formats in ACF
+                        $image_url = is_array($alt_thumb) ? $alt_thumb['url'] : $alt_thumb;
+                    } elseif (has_post_thumbnail($post_id)) {
+                        $thumb_url = get_the_post_thumbnail_url($post_id, 'large');
+                        if ($thumb_url) {
+                            $image_url = $thumb_url;
+                        }
+                    }
+                }
+
+                // Category details
+                $cat_name = esc_html($category->name);
+                $catlimit = 170;
+                $cat_desc = esc_html(wp_html_excerpt($category->description, $catlimit, '...'));
+                $cat_link = esc_url(get_term_link($category));
+                $cat_link = str_replace('/country-category/', '/', $cat_link);
+        ?>
+            <a href="<?php echo $cat_link; ?>"
+               class="card-link"
+               aria-label="Explore <?php echo $cat_name; ?>">
+                <div class="card">
+                    <img src="<?php echo esc_url($image_url); ?>" alt="<?php echo $cat_name; ?>">
+                    <h3><?php echo $cat_name; ?></h3>
+                    <?php if ($cat_desc) : ?>
+                        <p><?php echo $cat_desc; ?></p>
+                    <?php endif; ?>
+                    <span class="card-cta">
+                        Explore <?php echo $cat_count; ?> local DMC<?php echo ($cat_count !== 1) ? 's' : ''; ?>
+                    </span>
+                </div>
+            </a>
+        <?php
+            endif;
+        endforeach; ?>
+    </div>
+    <?php endif; ?>
 </section>
 
 <section id="testimonials">
     <div class="tflex">
-<div class="testholster">
-    <h2>TESTIMONIALS</h2>
+        <div class="testholster">
+            <h2>TESTIMONIALS</h2>
 
-    <?php
-    $featured_tests = get_field('testimonials'); // ACF relationship field
-    if ( $featured_tests ) : ?>
-        
-        <div class="testimonialslider">
-            <?php foreach ( $featured_tests as $test ) : 
+            <?php
+            $argsx = array(
+                'post_type'      => 'testimonials',
+                'posts_per_page' => -1,
+                'testimonial-category'  => 'home-page',
+                'post_status'    => 'publish',
+            );
+
+            $testimonials_query = new WP_Query( $argsx );
+
+            if ( $testimonials_query->have_posts() ) : ?>
                 
-                // Make WordPress aware of the current post
-                $post = $test;
-                setup_postdata( $post );
-            ?>
-                <div>
-                    <div class="testo">
-                        <div><?php the_content(); ?></div>
-                        <p><?php the_title(); ?></p>
-                    </div>
+                <div class="testimonialslider">
+                    <?php while ( $testimonials_query->have_posts() ) : $testimonials_query->the_post(); ?>
+                        <div>
+                            <div class="testo">
+                                <div><?php the_content(); ?></div>
+                                <p><?php the_title(); ?></p>
+                            </div>
+                        </div>
+                    <?php endwhile; ?>
                 </div>
-            <?php endforeach; ?>
+
+                <?php wp_reset_postdata(); ?>
+            <?php endif; ?>
         </div>
 
-        <?php wp_reset_postdata(); ?>
-    <?php endif; ?>
-</div>
-    <div class="newsigner">
-        <h4>Sign Up to Our Newsletter</h4>
-        <p>Join Over 40k Travel Professionals</p>
-        <?php echo do_shortcode('[contact-form-7 id="9946b48" title="Newsletter_home"]'); ?>
-    </div>
+        <div class="newsigner">
+            <h4>Sign Up to Our Newsletter</h4>
+            <p>Join Over 40k Travel Professionals</p>
+            <?php echo do_shortcode('[contact-form-7 id="9946b48" title="Newsletter_home"]'); ?>
+        </div>
     </div>
 </section>
 
@@ -222,7 +203,7 @@ get_header(); ?>
 <section id="blogitems">
     <div class="titlebanner">
     <h2>LATEST NEWS</h2>
-    <a href="/news-events/" class="seemore">SEE MORE</a>
+     <a href="/news-events/" class="seemore desk">SEE MORE</a>
     </div>
 
     <?php
@@ -263,78 +244,9 @@ if ($news_query->have_posts()) : ?>
 <?php else : ?>
     <p>No recent news found.</p>
 <?php endif; ?>
+ <a href="/news-events/" class="seemore mobs">SEE MORE</a>
 
 </section>
-<script>
-document.addEventListener('DOMContentLoaded', function () {
-  const input      = document.getElementById('country-search');
-  const resultsBox = document.getElementById('country-search-results');
-  const icon       = document.getElementById('country-search-icon');
 
-  let currentLink = null; // link of the selected/first-match country
-  let debounceTimer;
-
-  function clearResults() {
-    resultsBox.innerHTML = '';
-    resultsBox.style.display = 'none';
-  }
-
-  input.addEventListener('input', function () {
-    const query = this.value.trim();
-    currentLink = null;
-
-    clearTimeout(debounceTimer);
-
-    if (query.length < 2) {
-      clearResults();
-      return;
-    }
-
-    debounceTimer = setTimeout(() => {
-      fetch(`/wp-json/custom/v1/country-search?search=${encodeURIComponent(query)}`)
-  .then(res => res.json())
-  .then(data => {
-    clearResults();
-
-    if (!Array.isArray(data) || data.length === 0) return;
-
-    currentLink = data[0].link;
-
-    data.forEach(item => {
-      const li = document.createElement('li');
-      li.textContent = item.title;
-      li.dataset.link = item.link;
-
-      li.addEventListener('click', () => {
-        input.value = item.title;
-        currentLink = item.link;
-        clearResults();
-        window.location.href = item.link;
-      });
-
-      resultsBox.appendChild(li);
-    });
-
-    resultsBox.style.display = 'block';
-  })
-  .catch(err => console.error('Country search error:', err));
-    }, 250); // debounce
-  });
-
-  // Click the magnifying-glass icon -> go to selected/best-match country
-  icon.addEventListener('click', function () {
-    if (currentLink) {
-      window.location.href = currentLink;
-    }
-  });
-
-  // close dropdown when clicking outside
-  document.addEventListener('click', function (e) {
-    if (!e.target.closest('.fsearch')) {
-      clearResults();
-    }
-  });
-});
-</script>
 
 <?php get_footer(); ?>

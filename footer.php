@@ -43,9 +43,9 @@
 </div><!-- #page -->
 
 <?php wp_footer(); ?>
-<a href="/contact" class="floating-contact-btn" aria-label="Contact Us">
+<!-- <a href="/contact" class="floating-contact-btn" aria-label="Contact Us">
     Contact
-</a>
+</a> -->
 <div id="rfpmodal" class="modal" aria-hidden="true">
 
   <!-- Modal content -->
@@ -56,5 +56,98 @@
   </div>
 
 </div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  function initCountrySearch(wrap) {
+    const input      = wrap.querySelector('input[type="text"]');
+    const resultsBox = wrap.querySelector('.country-search-results');
+    const icon       = wrap.querySelector('.magnificz');
+
+    if (!input || !resultsBox || !icon) return;
+
+    let currentLink = null; // link of the selected/first-match country
+    let debounceTimer;
+
+    function clearResults() {
+      resultsBox.innerHTML = '';
+      resultsBox.style.display = 'none';
+    }
+
+    input.addEventListener('input', function () {
+      const query = this.value.trim();
+      currentLink = null;
+
+      clearTimeout(debounceTimer);
+
+      if (query.length < 2) {
+        clearResults();
+        return;
+      }
+
+      debounceTimer = setTimeout(() => {
+        fetch(`/wp-json/custom/v1/country-search?search=${encodeURIComponent(query)}`)
+          .then(res => res.json())
+          .then(data => {
+            clearResults();
+
+            if (!Array.isArray(data) || data.length === 0) return;
+
+            currentLink = data[0].link;
+
+            data.forEach(item => {
+              const li = document.createElement('li');
+              li.textContent = item.title;
+              li.dataset.link = item.link;
+
+              li.addEventListener('click', () => {
+                input.value = item.title;
+                currentLink = item.link;
+                clearResults();
+                window.location.href = item.link;
+              });
+
+              resultsBox.appendChild(li);
+            });
+
+            resultsBox.style.display = 'block';
+          })
+          .catch(err => console.error('Country search error:', err));
+      }, 250); // debounce
+    });
+
+    // Click the magnifying-glass icon -> go to selected/best-match country
+    icon.addEventListener('click', function () {
+      if (currentLink) {
+        window.location.href = currentLink;
+      }
+    });
+
+    // Optional: press Enter to go to the best match
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' && currentLink) {
+        e.preventDefault();
+        window.location.href = currentLink;
+      }
+    });
+
+    // expose so the outside-click handler can close this instance
+    wrap._clearCountryResults = clearResults;
+  }
+
+  // Initialise every search on the page (hero + menu)
+  document.querySelectorAll('.fsearch').forEach(initCountrySearch);
+
+  // Close any open dropdown when clicking outside its own search
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('.fsearch').forEach(function (wrap) {
+      if (!wrap.contains(e.target) && wrap._clearCountryResults) {
+        wrap._clearCountryResults();
+      }
+    });
+  });
+});
+</script>
 </body>
 </html>

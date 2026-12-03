@@ -284,6 +284,38 @@ function output_country_posts_by_category_mobile( $category_slug ) {
     wp_reset_postdata();
 }
 
+function select_country_posts_by_category( $category_slug ) {
+    $args = array(
+        'post_type'      => 'country',
+        'post_status'    => 'publish',
+        'tax_query'      => array(
+            array(
+                'taxonomy' => 'country-category',
+                'field'    => 'slug',
+                'terms'    => $category_slug,
+            ),
+        ),
+        'posts_per_page' => -1,
+        'orderby'        => 'title',
+        'order'          => 'ASC',
+    );
+
+    $query = new WP_Query( $args );
+
+    if ( $query->have_posts() ) {
+        echo '<option value="">SELECT COUNTRY...</option>';
+        
+        while ( $query->have_posts() ) {
+            $query->the_post();
+            echo '<option value="' . esc_url( get_permalink() ) . '">' . esc_html( get_the_title() ) . '</option>';
+        }
+    } else {
+        echo '<option value="">No countries found in this category</option>';
+    }
+
+    wp_reset_postdata();
+}
+
 function output_country_cards_by_category( $category_slug ) {
     // Query args
     $args = array(
@@ -633,3 +665,32 @@ function custom_country_title_search( WP_REST_Request $request ) {
 
     return rest_ensure_response( $results );
 }
+
+// add_filter('wp_nav_menu_items', function ($items, $args) {
+//   if ($args->theme_location === 'primary') { // change to your menu location
+//     $items .= '<li class="menu-item menu-country-search">
+//      <div class="fsearch fsearch--menu">
+//   <input type="text" id="country-search-menu" class="country-search-input" placeholder="Country" autocomplete="off" aria-label="Search by country">
+//   <div class="magnificz" id="country-search-icon-menu">
+//     <img src="/wp-content/uploads/2024/12/Icon-map-search.svg" alt="">
+//   </div>
+//   <ul class="country-search-results" id="country-search-results-menu"></ul>
+// </div>
+//     </li>';
+//   }
+//   return $items;
+// }, 10, 2);
+
+
+add_filter('walker_nav_menu_start_el', function ($output, $item, $depth, $args) {
+  if (in_array('menu-country-search', (array) $item->classes, true)) {
+    return '<div class="fsearch fsearch--menu">
+      <input type="text" id="country-search-menu" class="country-search-input" placeholder="Country" autocomplete="off" aria-label="Search by country">
+      <div class="magnificz" id="country-search-icon-menu">
+        <img src="/wp-content/uploads/2024/12/Icon-map-search.svg" alt="">
+      </div>
+      <ul class="country-search-results" id="country-search-results-menu"></ul>
+    </div>';
+  }
+  return $output;
+}, 10, 4);

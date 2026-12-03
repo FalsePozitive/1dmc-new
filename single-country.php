@@ -114,7 +114,7 @@ if (!empty($ccmail)) {
     $cc .= ',' . $ccmail;
 }
 ?>
-<a href="mailto:<?php echo htmlspecialchars($email); ?>?cc=<?php echo rawurlencode($cc); ?>">EMAIL REQUEST</a>
+<a href="mailto:<?php echo htmlspecialchars($email); ?>?cc=<?php echo rawurlencode($cc); ?>">QUOTE REQUEST</a>
                     <?php if ( ! empty( $website ) ) : ?>
                         <a href="https://<?php echo $website; ?>" target="_blank">WEBSITE</a>
                     <?php endif; ?>
@@ -315,7 +315,7 @@ if ( ! empty($featured_posts) ) :
 <section id="blogitems">
     <div class="titlebanner">
         <h2>LATEST NEWS</h2>
-        <a href="/news-events/" class="seemore">SEE MORE</a>
+        <a href="/news-events/" class="seemore desk">SEE MORE</a>
     </div>
 
     <div class="bgrid">
@@ -345,6 +345,7 @@ if ( ! empty($featured_posts) ) :
     </div>
 
     <?php wp_reset_postdata(); ?>
+    <a href="/news-events/" class="seemore mobs">SEE MORE</a>
 </section>
 <?php endif; ?>
 
